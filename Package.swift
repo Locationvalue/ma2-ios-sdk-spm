@@ -9,7 +9,7 @@ import PackageDescription
 //
 // `sdkVersion` と各 binaryTarget の `checksum` は、SDK 側のリリースワークフローで自動更新される。
 
-let sdkVersion = "1.29.0-alpha1"
+let sdkVersion = "1.29.0"
 
 func xcframeworkURL(_ module: String) -> String {
     "https://github.com/Locationvalue/ma2-ios-sdk-spm/releases/download/\(sdkVersion)/\(module).xcframework.zip"
@@ -74,7 +74,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusHierarchicalMenuSDK",
             url: xcframeworkURL("NautilusHierarchicalMenuSDK"),
-            checksum: "dabe2402080d8a73214c39a87de741f335a789634aaf50080c942988a0c09c12"
+            checksum: "9482043535104a306d9c3740948835540e2b71b22fb2519d838767498974a477"
         ),
         .target(
             name: "_NautilusHierarchicalMenuSDKBridge",
@@ -93,7 +93,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusAnalyticsSDK",
             url: xcframeworkURL("NautilusAnalyticsSDK"),
-            checksum: "9c70c2fc5b0003e599bb557d51a52ece2ce15dd3a7b347722eb912556e01634a"
+            checksum: "0e9a2ac334d08730fa0fd209ba73ede37690b4f56aab5c07e0428c817f92ce3a"
         ),
         .target(
             name: "_NautilusAnalyticsSDKBridge",
@@ -111,7 +111,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusBannerSDK",
             url: xcframeworkURL("NautilusBannerSDK"),
-            checksum: "929400e3d5c33b36ab04e1ae0963a670206128f1d006ad037ac365c9d801e7d1"
+            checksum: "0215178db226b0b0cf62166d0bf127304584aa387edcdb3b1434e6cae976744e"
         ),
         .target(
             name: "_NautilusBannerSDKBridge",
@@ -133,7 +133,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusCampaignSDK",
             url: xcframeworkURL("NautilusCampaignSDK"),
-            checksum: "5a64bd6792b87f979bf69de4b82c7620e9f4d4c1710efca14d375791108f1e9d"
+            checksum: "76224801096771eb1d6c36a45d5c71605d5bda7401b0760b4a107bdbeb8a9d71"
         ),
         .target(
             name: "_NautilusCampaignSDKBridge",
@@ -152,7 +152,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusCheckInSDK",
             url: xcframeworkURL("NautilusCheckInSDK"),
-            checksum: "c0a6b0f7dec96530462639a66eb8d4382794c0ef327a81837b6ccca502a89f4c"
+            checksum: "a18365050b09edbdf4aafd51cba7af49db471dbc72ea804923c3e6022dc9a7f6"
         ),
         .target(
             name: "_NautilusCheckInSDKBridge",
@@ -171,7 +171,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusCodeImageProvidersSDK",
             url: xcframeworkURL("NautilusCodeImageProvidersSDK"),
-            checksum: "a969cf9661c383876a30db37461de469b243e5962d408b5c9d6e2470d62ea6cf"
+            checksum: "5791d0d904153c10817e2b840e128a4685470248b12f5217794ce08af7501d89"
         ),
         .target(
             name: "_NautilusCodeImageProvidersSDKBridge",
@@ -187,7 +187,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusCodeReaderSDK",
             url: xcframeworkURL("NautilusCodeReaderSDK"),
-            checksum: "f3866f3252823893f9bce3acec0cf590b637464f08c076d06c495b5862e1cc7c"
+            checksum: "eb12c015d868ee7ae927664710ff802a6db554436592e9d050c5f44102ea791d"
         ),
         .target(
             name: "_NautilusCodeReaderSDKBridge",
@@ -202,7 +202,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusCollectionCardSDK",
             url: xcframeworkURL("NautilusCollectionCardSDK"),
-            checksum: "9698abff86d834a12113be80664fba3c7c41721ac1b0d10502ceb22c6b1809a7"
+            checksum: "d30463eff0a32835ba86c3bb3a1cf0c759bb51f597e4e45375c5a7e2e059b3f1"
         ),
         .target(
             name: "_NautilusCollectionCardSDKBridge",
@@ -221,7 +221,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusConfigSDK",
             url: xcframeworkURL("NautilusConfigSDK"),
-            checksum: "b412a02536b061cc93dd2fac6c6801a08b1e58bc08a3abcb685dd5be1dba9a46"
+            checksum: "a1109dc4fbc79e3b08a0a95f654b99794a945f711b99bf732996fc3f2ed9de72"
         ),
         .target(
             name: "_NautilusConfigSDKBridge",
@@ -237,7 +237,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusContainerSDK",
             url: xcframeworkURL("NautilusContainerSDK"),
-            checksum: "46a47e44c187141c4e9a469bb92d91f931b8232343b2abd838de4c2ffb15f9c9"
+            checksum: "1640c449f5ae7c3d94f1be6bc01839682173e4132fb8fe1b91303034191ed50d"
         ),
 
         // MARK: - Content
@@ -245,7 +245,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusContentSDK",
             url: xcframeworkURL("NautilusContentSDK"),
-            checksum: "4ee6cdfa230c1a9060306da243ee80decce18d5d915b287866e2d0c78b8f7269"
+            checksum: "e83e31b3229a1abc1cda2fffdbc374e967036e8aaf2705821f45f8406f3885fe"
         ),
         .target(
             name: "_NautilusContentSDKBridge",
@@ -267,7 +267,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusCoreSDK",
             url: xcframeworkURL("NautilusCoreSDK"),
-            checksum: "4482fa48b0acd0abac068986685960824050a285f0cbbbb9e335c2549c4cba6b"
+            checksum: "ba46759e30566c03c9e70c641fb0320f75736a04d9562febf1812c44195276f8"
         ),
         .target(
             name: "_NautilusCoreSDKBridge",
@@ -283,7 +283,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusCouponSDK",
             url: xcframeworkURL("NautilusCouponSDK"),
-            checksum: "12fec6176f98643ee9d700c61e42cc20a35fc04b235f47e9418b070c8874afb0"
+            checksum: "c10ae54840f299dd3370cf01b026650b3db831e0f97fb876acd5a72a7f1d26dc"
         ),
         .target(
             name: "_NautilusCouponSDKBridge",
@@ -306,7 +306,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusGeoUtilSDK",
             url: xcframeworkURL("NautilusGeoUtilSDK"),
-            checksum: "785cd38ef3ab5c503a2a4085b10d89e8e5c32e9e1c636e491fded3383302c20c"
+            checksum: "7f461fcd596bd0a26bf9b462d786e0c3ccd0272be4e46eaf39345bf6a849f4aa"
         ),
         .target(
             name: "_NautilusGeoUtilSDKBridge",
@@ -325,7 +325,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusIdentifySDK",
             url: xcframeworkURL("NautilusIdentifySDK"),
-            checksum: "15cdb2f1d70bb1cd87b9d4c17f41b3a0f3e5c9a26400894d0adce68835d2c636"
+            checksum: "7766975562443ed419e821792edda27d949b7dffe770249e52a5e088281803e9"
         ),
         .target(
             name: "_NautilusIdentifySDKBridge",
@@ -342,7 +342,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusImagingSDK",
             url: xcframeworkURL("NautilusImagingSDK"),
-            checksum: "1e2745b9ea22a45385d83d9328303fc3a6a53dd9e88691e2094b0308d64a8611"
+            checksum: "feb48a9a5026b971c3772a7dbe5332286a7ef3f3f0365326d077b1cecb8372bc"
         ),
 
         // MARK: - InAppMessage
@@ -350,7 +350,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusInAppMessageSDK",
             url: xcframeworkURL("NautilusInAppMessageSDK"),
-            checksum: "2664b1919adcea84d7819a355f0639ff3d7b3e91383172a2c605b587d15e59bb"
+            checksum: "16591d9eb959b78b1572461613c14e99af628ca0c311115a6e33b80b29f097b3"
         ),
         .target(
             name: "_NautilusInAppMessageSDKBridge",
@@ -372,7 +372,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusIntroSDK",
             url: xcframeworkURL("NautilusIntroSDK"),
-            checksum: "1d10936ae27e5aefa4fbf312cf1f609e68d5748993b955741f79a6c16a0dda78"
+            checksum: "f58ee6fbbf3fc612d8e515d2fb8f4a3ce06889daa62194cec46ba9d3fc9d5fad"
         ),
         .target(
             name: "_NautilusIntroSDKBridge",
@@ -392,7 +392,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusLoggingSDK",
             url: xcframeworkURL("NautilusLoggingSDK"),
-            checksum: "cb3a12fd06611055ddc21186b617c285b7b7bc05f1a88a31a74c88dca0e8ed2a"
+            checksum: "788b0cc7dd0fd4b9df59d2e1aa514c9f92306d4eecd6efdc68bc4d4ca274829e"
         ),
 
         // MARK: - Lottery
@@ -400,7 +400,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusLotterySDK",
             url: xcframeworkURL("NautilusLotterySDK"),
-            checksum: "c5156df33c020b1a0c0d3b497e741814d6478e99f2578dbd03d8bfbf8965d182"
+            checksum: "86b1903f1218ecca457dd85dba1f7ac1c5114d940f37b76bd79e2e63372c87bf"
         ),
         .target(
             name: "_NautilusLotterySDKBridge",
@@ -421,7 +421,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusLotteryUISDK",
             url: xcframeworkURL("NautilusLotteryUISDK"),
-            checksum: "de81055cb9486f7549706bdd5eba536c84602e680c7209602401af9126ae063a"
+            checksum: "ce89b221d8eb443cf4d7c715718cba3e08771d52d61929226963de5ead3f7d70"
         ),
         .target(
             name: "_NautilusLotteryUISDKBridge",
@@ -446,7 +446,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusMaintenanceSDK",
             url: xcframeworkURL("NautilusMaintenanceSDK"),
-            checksum: "afc232cc8b7b4b939269f5e6fbf7ce348fa2389c2f732540d83ba674080f5327"
+            checksum: "856cc69a007b0f209525d059437aca194913de1dc42bafa7d36550c24196ff3e"
         ),
         .target(
             name: "_NautilusMaintenanceSDKBridge",
@@ -464,7 +464,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusNotificationSDK",
             url: xcframeworkURL("NautilusNotificationSDK"),
-            checksum: "c35210e86372e48b47a8da1e35241247b166574a3047f7c31cde07c9a72a9ecb"
+            checksum: "3e3111ceb2e96dcdfb55fc52f3e123e9e72c5a48f00dea5a605efc307baf2703"
         ),
         .target(
             name: "_NautilusNotificationSDKBridge",
@@ -482,7 +482,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusNotificationServiceSDK",
             url: xcframeworkURL("NautilusNotificationServiceSDK"),
-            checksum: "4351bc793df3a88588a74f0d0bf2544b6df3b76abfcdead7ee9ab2e69491a0dc"
+            checksum: "5c3fffa8150693dd20a540e04a974c7d1f7e817e0740005499f5d5519f1a6d7f"
         ),
 
         // MARK: - NotificationUI
@@ -490,7 +490,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusNotificationUISDK",
             url: xcframeworkURL("NautilusNotificationUISDK"),
-            checksum: "3d979ed7bc77c19fc7c21f4e822faa850c9b11671d87bdee5c0deda346966d15"
+            checksum: "73e20e0566122231d55c69f3d3b353ad539ff3d241458ba77c31092352bde222"
         ),
         .target(
             name: "_NautilusNotificationUISDKBridge",
@@ -513,7 +513,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusPointSDK",
             url: xcframeworkURL("NautilusPointSDK"),
-            checksum: "3358d6c31a2ea3e635b94dcdcf8f06b3627fca60a67d286a5e38edcea79503ed"
+            checksum: "7d0bddc64b0baf1649d4a87c3aaf10ea0065c5f6f78736a205fc3a16d4db7e3a"
         ),
         .target(
             name: "_NautilusPointSDKBridge",
@@ -532,7 +532,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusServerTimeSDK",
             url: xcframeworkURL("NautilusServerTimeSDK"),
-            checksum: "38ed8004d2260c15e7dd3039583604303529527ed3e3bd7e2ec31aabbc3c2eb6"
+            checksum: "cf77503143baa098125d21b66b4210acbae0f4e377c0eb7186c338bfe4c0e03e"
         ),
         .target(
             name: "_NautilusServerTimeSDKBridge",
@@ -550,7 +550,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusShopSDK",
             url: xcframeworkURL("NautilusShopSDK"),
-            checksum: "28adc795461f5a3ff7d9c63d3c6221cd44535f5df3eee2df44c53f2414aa1695"
+            checksum: "56ad6b5a7b72a417ff268fa0e3a76703491390db7ddee696b7bf67b69b13c7b3"
         ),
         .target(
             name: "_NautilusShopSDKBridge",
@@ -573,7 +573,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusStampRallyUISDK",
             url: xcframeworkURL("NautilusStampRallyUISDK"),
-            checksum: "2538eff718f2d13d8f83a0c42241058c67e1765fa503d9a79e6f5f56c721da6f"
+            checksum: "65b7561aa108b30544eb873d03ac631634b9c747f4d4ef79d4e129c9ad2808c3"
         ),
         .target(
             name: "_NautilusStampRallyUISDKBridge",
@@ -597,7 +597,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusStampSDK",
             url: xcframeworkURL("NautilusStampSDK"),
-            checksum: "89733038f5182be9ea1b558d305991864e3eb4dd5e8100dd42ef706110289d81"
+            checksum: "a503b3d356750691752082314c72010cb66ed1ce90467523410b207dfcda7ec7"
         ),
         .target(
             name: "_NautilusStampSDKBridge",
@@ -616,7 +616,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusStampUISDK",
             url: xcframeworkURL("NautilusStampUISDK"),
-            checksum: "f3a2289411b6e0378b29e1dd7ae98e35840553bcbbf59b4e95305e2dfdfd2c72"
+            checksum: "696e0c3c467882c6b95f4207088b56cffb16fe501a81a755363930ef3a296405"
         ),
         .target(
             name: "_NautilusStampUISDKBridge",
@@ -641,7 +641,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusUISDK",
             url: xcframeworkURL("NautilusUISDK"),
-            checksum: "02331acfee226ee21378fc0dd39d6d2f77cd5d72a38b9249efb980e6ec963610"
+            checksum: "9c9921b5e1f87e775f703548b944de4007c08f31aa31d9dc73c7afbc6f7d42fc"
         ),
         .target(
             name: "_NautilusUISDKBridge",
@@ -660,7 +660,7 @@ let package = Package(
         .binaryTarget(
             name: "_NautilusUserInfoSDK",
             url: xcframeworkURL("NautilusUserInfoSDK"),
-            checksum: "baf0fcd57ef23781707785408a3b454d72875694b40bc9fd637000d7017e0d33"
+            checksum: "72017a37b2e80121413700f3f4fc6c78e451c265fc730ea2518262fd0834bf41"
         ),
         .target(
             name: "_NautilusUserInfoSDKBridge",
